@@ -1,5 +1,7 @@
 # FIELD 13
 
+[![Firmware checks](https://github.com/gustavorubim/field13-macropad/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/gustavorubim/field13-macropad/actions/workflows/ci.yml)
+
 An original, editable DIY macropad prototype with 13 MX hot-swap keys, a rotary encoder, a two-axis joystick, an optional touch position and a soldered Raspberry Pi Pico W.
 
 ![FIELD 13 CAD assembly](renders/FIELD13_CAD_preview.png)
@@ -69,3 +71,7 @@ The electrical notes identify the final PCB, final ERC/DRC commands and report f
 The requested arrangement was inspired by [OpenAI Supply Co. × Work Louder](https://openai.com/supply/co-lab/work-louder/). FIELD 13 is an independent DIY design, not an official product, clone firmware, compatibility certification or endorsement.
 
 Component geometry and electrical constraints are based on the manufacturer sources linked in the BOM and electrical notes. Optional Microbridge interoperability is pinned to [DevVig/microbridge, fcd0aba](https://github.com/DevVig/microbridge/tree/fcd0aba7a4fa360ca8690681bd7b049fa3682f10). Third-party datasheets and external executable tools are not republished in this repository.
+
+## Contributing and licensing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). Code, CAD, mechanical designs, libraries and third-party assets may have different rights requirements. No repository-wide license file has been established; confirm the relevant rights before redistribution. Firmware CI runs software checks only and does not certify hardware or manufacturing readiness.
